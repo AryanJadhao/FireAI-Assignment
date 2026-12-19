@@ -1,0 +1,28 @@
+{
+  "fy": "2024-25",
+  "cess_rate": 0.03,
+  "old_regime": {
+    "standard_deduction": 50000,
+    "rebate_limit": 500000,
+    "rebate_max": 12500,
+    "slabs": [
+      [250000, 0.0],
+      [500000, 0.05],
+      [1000000, 0.2],
+      [null, 0.3]
+    ]
+  },
+  "new_regime": {
+    "standard_deduction": 50000,
+    "rebate_limit": 700000,
+    "rebate_max": 25000,
+    "slabs": [
+      [300000, 0.0],
+      [600000, 0.05],
+      [900000, 0.1],
+      [1200000, 0.15],
+      [1500000, 0.2],
+      [null, 0.3]
+    ]
+  }
+}
